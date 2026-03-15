@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API keys
+anon_key.txt
+
+# Temporary files
+tmp_runs.json
+*.tmp
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Supabase temp
+supabase/.temp/
+
+# Large schema files
+apify_schema.json
+apify_schema_utf8.json
